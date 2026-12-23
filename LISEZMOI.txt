@@ -1,0 +1,6 @@
+1. Installer Node.js (version LTS) depuis nodejs.org
+2. Décompresser le dossier, puis VS Code > Fichier > Ouvrir le dossier
+3. Terminal > Nouveau terminal, taper : node server.js
+4. Ouvrir http://localhost:3000 et envoyer un formulaire
+5. Les réponses sont dans le dossier data/ (fichiers .csv, lisibles avec Excel)
+Fermez le fichier Excel pendant la collecte : il peut bloquer l'écriture.
